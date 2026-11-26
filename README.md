@@ -1,78 +1,34 @@
-# 👋 Hi, I'm Paul | Data Scientist & Finance Analytics Expert
+## Paul O. Adeyemi
 
-**Turning data into actionable insights for fintech and financial services.**
+**Applied mathematics: numerical methods for differential equations, inverse problems and mathematical biology**
 
-I'm a data scientist specializing in **financial analytics, risk modeling, and business intelligence**. With expertise in Python, SQL, and Power BI, I build end-to-end solutions that drive decision-making in the fintech space.
+Erasmus Mundus double-degree master's student in Mathematical Engineering at the University of L'Aquila (Italy) and Brno University of Technology (Czech Republic), graduating June 2027. B.Tech. in Industrial Mathematics (First-Class Honours), Federal University of Technology Akure, 2024.
 
----
+I build mathematical models and numerical methods, then check what the data can and cannot determine: stability and convergence of the scheme, verified gradients, identifiability of the parameters, and an independent re-implementation where the conclusions depend on the numbers.
 
-## 🛠️ Technical Stack
+**Seeking a PhD position in applied mathematics, starting Fall 2027.**
 
-**Languages & Databases:**
-- 🐍 Python (Pandas, NumPy, SciPy, Scikit-learn)
-- 🗄️ SQL (Data extraction, transformation, complex queries)
+### Research projects
 
-**Business Intelligence & Visualization:**
-- 📊 Power BI (Dashboards, DAX, data modeling)
-- 📈 Excel/VBA
+**[Change-point transmission and parameter identifiability in an SEIR model of the 2023–2024 West Midlands measles outbreak](https://github.com/laplacepaul/west-midlands-measles-seir)** · [DOI 10.5281/zenodo.24560052](https://doi.org/10.5281/zenodo.24560052)
+SEIR models fitted to UKHSA surveillance data. Profile likelihoods separate structural from practical identifiability. The two transmission specifications explain the epidemic turnover by different mechanisms: susceptible depletion versus a fall in effective transmission. All interval endpoints were verified by an independent re-implementation. *Python, SciPy.*
 
-**Specialized Skills:**
-- Quantitative Finance (Black-Scholes, Monte Carlo simulations, Greeks)
-- Machine Learning (Regression, classification, feature engineering)
-- Financial Modeling & Analysis
-- EDA (Exploratory Data Analysis)
-- Risk & Performance Analytics
+**[Numerical analysis and PDE-constrained optimization for inverse heat-source reconstruction](https://github.com/laplacepaul/inverse-heat-source-reconstruction)**
+Reconstruction of a distributed source in the 2D heat equation from sparse, noisy sensors. The work includes an FTCS solver with stability and convergence analysis, a discrete adjoint gradient verified to 10⁻¹¹, Tikhonov regularization, and an identifiability study. 40-page technical report. *Python, NumPy, SciPy.*
 
----
+**Master's thesis (in progress):** structured state-space models (S4, SaShiMi) for audio restoration, supervised by Ing. Ondřej Mokrý, Ph.D., at Brno University of Technology.
 
-## 💼 Featured Projects
+**Undergraduate thesis:** a fifth-order hybrid block method for second-order initial value problems, covering order, zero-stability, convergence and the region of absolute stability. *MATLAB.*
 
-### 🎯 [Option Pricing Model](https://github.com/laplacepaul/option-pricing-model)
-European option pricing using Black-Scholes formula and Monte Carlo simulation. Demonstrates advanced quantitative finance concepts including Greeks calculation, Put-Call Parity validation, and Geometric Brownian Motion modeling.
-- **Tech:** Python, NumPy, SciPy, Matplotlib
+### Interests
 
-### 📊 [Road Accident Analysis Dashboard](https://github.com/laplacepaul/Road-Accident-Analysis)
-Comprehensive Power BI dashboard analyzing accident trends, severity patterns, and contributing factors. Full project showcasing data visualization best practices.
-- **Tech:** Power BI, SQL, Data Modeling
+- Numerical methods for time-dependent and nonlinear PDEs: time integration, stability, convergence
+- Mathematical modelling and dynamical systems, especially in biology and epidemiology
+- Inverse problems: parameter estimation, regularization, identifiability
+- Numerical and stochastic optimization: PDE-constrained and adjoint-based optimization, quasi-Newton and stochastic gradient methods
+- Signal reconstruction and restoration: audio inpainting, sparsity-based methods, structured state-space models
+- Scientific machine learning for physical systems
 
-### 🏥 [Hospital ER Dashboard](https://github.com/laplacepaul/hospital-er-dashboard)
-Real-time emergency room analytics dashboard for operational insights and resource optimization.
-- **Tech:** Power BI, HTML, Data Integration
+### Contact
 
-### 👥 [HR Analytics Dashboard](https://github.com/laplacepaul/HR--Dashboard---MYSQL-POWER-BI)
-Employee analytics and workforce insights combining SQL data extraction with Power BI visualization.
-- **Tech:** MySQL, Power BI, Data Analysis
-
-### 💰 [Bank Loan Analysis](https://github.com/laplacepaul/Bank-Loan-Analysis)
-Comprehensive lending risk analysis and portfolio performance evaluation for financial institutions.
-- **Tech:** Python, SQL, Financial Analytics
-
----
-
-## 🎓 What I Do
-
-- **Financial Analytics:** Risk modeling, pricing, performance attribution, and regulatory reporting
-- **Data Engineering:** ETL pipelines, SQL optimization, data quality assurance
-- **Business Intelligence:** Interactive dashboards, KPI tracking, data storytelling
-- **Machine Learning:** Predictive modeling, feature engineering, model evaluation
-- **Quantitative Finance:** Options pricing, Monte Carlo simulations, financial derivatives
-
----
-
-## 🚀 Currently Exploring
-
-- Advanced quantitative finance techniques
-- ML applications in fintech
-- Scalable data solutions
-
----
-
-## 📫 Let's Connect
-
-- **GitHub:** You're already here! 👆
-- Open to opportunities in **fintech, banking, insurance, and investment management**
-- Interested in **collaborative projects** and **open source contributions**
-
----
-
-**"Data is the new oil, and insights are the engine."** 🚀
+pauloluwatimilehin.adeyemi@student.univaq.it · [LinkedIn](https://linkedin.com/in/paul-adeyemi-836b4a238)
